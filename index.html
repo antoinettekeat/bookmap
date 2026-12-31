@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Atlas cartographique des potentiels d'énergies renouvelables dans l'Oise, édition 2025.">
+  <meta name="theme-color" content="#123c35">
+  <title>Atlas des énergies renouvelables de l'Oise — 2025</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="topbar"><a class="brand" href="#"><span class="brand-mark">A</span> ATLAS <span class="brand-light">· OISE</span></a><span class="edition">ÉDITION 2025</span></nav>
+    <div class="hero-content">
+      <p class="eyebrow">ATLAS CARTOGRAPHIQUE</p>
+      <h1>Les énergies renouvelables<br><em>dans l’Oise</em></h1>
+      <p class="intro">Explorer les potentiels territoriaux de la biomasse, de la méthanisation et de l’énergie solaire à travers une collection de cartes thématiques.</p>
+      <a class="scroll-link" href="#cartes">Explorer les cartes <span>↓</span></a>
+    </div>
+    <div class="hero-stamp"><span>OISE</span><strong>60</strong><small>HAUTS-DE-FRANCE</small></div>
+  </header>
+
+  <main id="cartes" class="main">
+    <section class="section-head">
+      <div><p class="eyebrow dark">COLLECTION CARTOGRAPHIQUE</p><h2>Les cartes du territoire</h2></div>
+      <p class="count"><strong id="count">6</strong> cartes disponibles</p>
+    </section>
+    <div class="toolbar">
+      <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Rechercher une carte…" aria-label="Rechercher une carte"></label>
+      <div class="filters" role="group" aria-label="Filtrer les cartes">
+        <button class="filter active" data-filter="Toutes">Toutes</button>
+        <button class="filter" data-filter="Biomasse">Biomasse</button>
+        <button class="filter" data-filter="Méthanisation">Méthanisation</button>
+        <button class="filter" data-filter="Solaire">Solaire</button>
+      </div>
+    </div>
+
+    <section class="grid" id="gallery">
+      <article class="card" data-category="Biomasse" data-search="chaufferies biomasse production chaleur oise 2025">
+        <a class="thumb" href="assets/chaufferies-biomasse.svg" target="_blank" rel="noopener"><img src="assets/chaufferies-biomasse-apercu.webp" alt="Carte des chaufferies biomasse potentielles dans l'Oise"></a>
+        <div class="card-body"><div class="meta"><span>BIOMASSE</span><span>01 / 06</span></div><h3>Chaufferies biomasse potentielles</h3><p>Potentiel pour la production de chaleur dans l’Oise en 2025.</p><a class="open-link" href="assets/chaufferies-biomasse.svg" target="_blank" rel="noopener">Ouvrir la carte <b>↗</b></a></div>
+      </article>
+
+      <article class="card" data-category="Biomasse" data-search="potentiel biomasse bois chaufferie collective oise 2025">
+        <a class="thumb" href="assets/biomasse-bois-apercu.webp" target="_blank" rel="noopener"><img src="assets/biomasse-bois-apercu.webp" alt="Carte du potentiel de biomasse bois pour chaufferie collective"></a>
+        <div class="card-body"><div class="meta"><span>BIOMASSE</span><span>02 / 06</span></div><h3>Potentiel de biomasse bois</h3><p>Ressource bois et potentiel de chaleur pour les chaufferies collectives.</p><a class="open-link" href="assets/biomasse-bois-apercu.webp" target="_blank" rel="noopener">Ouvrir la carte <b>↗</b></a></div>
+      </article>
+
+      <article class="card" data-category="Méthanisation" data-search="implantation potentielle méthaniseurs oise">
+        <a class="thumb" href="assets/methanisation-implantation.svg" target="_blank" rel="noopener"><img src="assets/methanisation-apercu.webp" alt="Carte du potentiel de méthanisation dans l'Oise"></a>
+        <div class="card-body"><div class="meta"><span>MÉTHANISATION</span><span>03 / 06</span></div><h3>Implantation potentielle de méthaniseurs</h3><p>Localisation des secteurs présentant un potentiel de méthanisation.</p><a class="open-link" href="assets/methanisation-implantation.svg" target="_blank" rel="noopener">Ouvrir la carte <b>↗</b></a></div>
+      </article>
+
+      <article class="card" data-category="Méthanisation" data-search="potentiel méthanisation oise 2025 production biogaz">
+        <a class="thumb" href="assets/methanisation-apercu.webp" target="_blank" rel="noopener"><img src="assets/methanisation-apercu.webp" alt="Carte du potentiel de méthanisation de l'Oise en 2025"></a>
+        <div class="card-body"><div class="meta"><span>MÉTHANISATION</span><span>04 / 06</span></div><h3>Potentiel de méthanisation</h3><p>Potentiel territorial et méthaniseurs existants dans l’Oise en 2025.</p><a class="open-link" href="assets/methanisation-apercu.webp" target="_blank" rel="noopener">Ouvrir la carte <b>↗</b></a></div>
+      </article>
+
+      <article class="card" data-category="Solaire" data-search="potentiel solaire oise carte énergie solaire">
+        <a class="thumb" href="assets/solaire-potentiel.svg" target="_blank" rel="noopener"><img src="assets/solaire-potentiel.svg" alt="Carte du potentiel solaire dans l'Oise"></a>
+        <div class="card-body"><div class="meta"><span>SOLAIRE</span><span>05 / 06</span></div><h3>Potentiel solaire</h3><p>Cartographie du potentiel de production d’énergie solaire.</p><a class="open-link" href="assets/solaire-potentiel.svg" target="_blank" rel="noopener">Ouvrir la carte <b>↗</b></a></div>
+      </article>
+
+      <article class="card" data-category="Solaire" data-search="potentiel solaire production MWh oise">
+        <a class="thumb" href="assets/solaire-mwh.svg" target="_blank" rel="noopener"><img src="assets/solaire-mwh.svg" alt="Carte du potentiel solaire exprimé en MWh"></a>
+        <div class="card-body"><div class="meta"><span>SOLAIRE</span><span>06 / 06</span></div><h3>Potentiel solaire – production en MWh</h3><p>Variante de la carte solaire avec indicateur de production en MWh.</p><a class="open-link" href="assets/solaire-mwh.svg" target="_blank" rel="noopener">Ouvrir la carte <b>↗</b></a></div>
+      </article>
+    </section>
+    <p id="empty" class="empty" hidden>Aucune carte ne correspond à cette recherche.</p>
+  </main>
+
+  <footer><div class="footer-inner"><div><a class="brand footer-brand" href="#"><span class="brand-mark">A</span> ATLAS <span class="brand-light">· OISE</span></a><p>Collection cartographique · Édition 2025</p></div><p class="footer-note">Cartes et données présentées à titre informatif.<br>Les fichiers originaux sont accessibles depuis chaque fiche.</p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
